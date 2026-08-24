@@ -1,0 +1,166 @@
+{
+  "n_samples": 24563,
+  "n_dims": 13,
+  "columns": [
+    "Beta",
+    "q",
+    "collisionality_elec",
+    "s-hat",
+    "temp_grad_elec",
+    "temp_grad_ion",
+    "dens_grad_elec",
+    "dens_grad_ion",
+    "impurity_density",
+    "impurity_charge",
+    "alpha_MHD",
+    "Ti_over_Te",
+    "ky"
+  ],
+  "normalization": "MinMaxScaler (full min-max)",
+  "coverage": {
+    "global_data": {
+      "mean": 1.2742314511025332,
+      "median": 1.2820149879905745
+    },
+    "global_halton": {
+      "mean": 0.5077726225468788,
+      "median": 0.5093390839134674
+    },
+    "global_ratio_mean": 2.509452842713853,
+    "local_data": {
+      "mean": 0.005914070099211991,
+      "median": 0.0010441436974617858,
+      "median_above_floor": 0.0010886836258973186,
+      "n_zero_d5": 586,
+      "pct_zero_d5": 2.3857020722224482,
+      "n_exact_zero_d5": 546,
+      "d5_floor": 1e-06
+    },
+    "local_halton": {
+      "mean": 0.5753029630601493,
+      "median": 0.5725202160976138,
+      "median_above_floor": 0.5725202160976138,
+      "n_zero_d5": 0,
+      "pct_zero_d5": 0.0,
+      "n_exact_zero_d5": 0,
+      "d5_floor": 1e-06
+    }
+  },
+  "zero_d5": {
+    "mgkdb_count": 586,
+    "mgkdb_percent": 2.3857020722224482,
+    "halton_count": 0,
+    "halton_percent": 0.0,
+    "mgkdb_exact_zero": 546,
+    "halton_exact_zero": 0,
+    "d5_floor": 1e-06,
+    "xmin_hist": 1e-05,
+    "definition": "l < 1e-06 on mean_knn arrays (near-zeros binned with exact zeros in panel b); log-hist cropped to x >= 1e-05"
+  },
+  "pca": {
+    "n90": 6,
+    "n95": 8,
+    "participation_ratio": 4.482222831224724,
+    "cumvar_8": [
+      0.38626277856990676,
+      0.5943530026890049,
+      0.7153923508994162,
+      0.8012815175888497,
+      0.8731112420816148,
+      0.9165667052390059,
+      0.941905044820342,
+      0.9653558328884869
+    ]
+  },
+  "priority_ranking": [
+    {
+      "param": "impurity_charge",
+      "priority": 0.24389281159717274,
+      "contribution": 0.1301195757981977,
+      "undercoverage": 0.9111649487171464
+    },
+    {
+      "param": "dens_grad_elec",
+      "priority": 0.1424104712864931,
+      "contribution": 0.11356967130036241,
+      "undercoverage": 0.6095652460291574
+    },
+    {
+      "param": "dens_grad_ion",
+      "priority": 0.1030994728517884,
+      "contribution": 0.07949039484074501,
+      "undercoverage": 0.630496142348179
+    },
+    {
+      "param": "temp_grad_elec",
+      "priority": 0.10271812601285736,
+      "contribution": 0.08028878436343746,
+      "undercoverage": 0.6219176013962654
+    },
+    {
+      "param": "temp_grad_ion",
+      "priority": 0.08342602612363936,
+      "contribution": 0.08024945107502499,
+      "undercoverage": 0.5053591458553276
+    },
+    {
+      "param": "Beta",
+      "priority": 0.07062977877490317,
+      "contribution": 0.07178266936170799,
+      "undercoverage": 0.4783093657495765
+    },
+    {
+      "param": "q",
+      "priority": 0.06022221675688917,
+      "contribution": 0.1134866917387974,
+      "undercoverage": 0.25796004546992213
+    },
+    {
+      "param": "impurity_density",
+      "priority": 0.051206839566905395,
+      "contribution": 0.14319886019669562,
+      "undercoverage": 0.17383173083561987
+    },
+    {
+      "param": "collisionality_elec",
+      "priority": 0.04651201966692041,
+      "contribution": 0.032473765581698566,
+      "undercoverage": 0.6962627962318441
+    },
+    {
+      "param": "alpha_MHD",
+      "priority": 0.04240027339178839,
+      "contribution": 0.10234727294408658,
+      "undercoverage": 0.201387738379607
+    },
+    {
+      "param": "Ti_over_Te",
+      "priority": 0.02433443469446796,
+      "contribution": 0.026650210450847703,
+      "undercoverage": 0.4438755894171995
+    },
+    {
+      "param": "s-hat",
+      "priority": 0.021401490211922967,
+      "contribution": 0.021580398786475212,
+      "undercoverage": 0.48208674670317986
+    },
+    {
+      "param": "ky",
+      "priority": 0.0077460390642516775,
+      "contribution": 0.004762253561923404,
+      "undercoverage": 0.7906928483653712
+    }
+  ],
+  "duplicates": {
+    "unique_physics_points_excl_ky": 4101,
+    "exact_duplicate_rows_incl_ky": 1781,
+    "mean_rows_per_physics_point": 5.989514752499391,
+    "note": "exact_duplicate_rows_incl_ky is not the same quantity as n_zero_d5 (local neighbor spacing); do not equate them."
+  },
+  "font_warnings": [],
+  "outputs": {
+    "pdf": "/Users/rta/mgkdb_paper/MGKDB_paper/figures/mgkdb_global_local_coverage_v2.pdf",
+    "png": "/Users/rta/mgkdb_paper/MGKDB_paper/figures/mgkdb_global_local_coverage_v2.png"
+  }
+}
